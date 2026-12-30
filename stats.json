@@ -1,0 +1,48 @@
+{
+ "repo": "26000-fire-apis-for-agents-by-agentpopulation",
+ "title": "Fire API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 26008,
+ "unique_urls": 26008,
+ "services": 4510,
+ "formats": {
+  "xml": 177,
+  "json": 25106,
+  "csv": 520,
+  "geojson": 205
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 12074,
+  "Government & Open Data": 9000,
+  "Transport & Mobility": 1224,
+  "Environment": 1022,
+  "Hydrology & Oceans": 780,
+  "Hazards": 779,
+  "Weather & Climate": 375,
+  "Energy": 245,
+  "Statistics & Economy": 134,
+  "Health": 129,
+  "Maritime": 94,
+  "Science": 73,
+  "Aviation": 61,
+  "Finance": 18
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `fire, fires, wildfire, burn, firestation`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Fire_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 26008
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
